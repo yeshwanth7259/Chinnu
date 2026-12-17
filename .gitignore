@@ -1,0 +1,4 @@
+# Ignore older single-file draft & OS clutter
+Our 2025 → 2026 Story ∞.html
+.DS_Store
+Thumbs.db

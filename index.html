@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>For My Queen Navya ∞ 2025 → 2026 Love Story</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 4K Three.js WebGL Stage -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="vignette"></div>
+
+  <!-- Entrance Gift Seal -->
+  <div id="gate" role="dialog" aria-label="Gift Entrance">
+    <div class="gate-crown">♛</div>
+    <div class="gate-badge">2025 → 2026 · Year-End Love Gift</div>
+    <h1 class="gate-title">For My Queen Navya</h1>
+    <div class="gate-names">CHINNU · BANGARU · MY QUEEN · NAVYA</div>
+    <p class="gate-sub">
+      Every photo, every ride, every bloom, and every heartbeat of our 2025 &amp; 2026 journey — crafted in 3D just for you.
+    </p>
+    <button id="btn-open-gift" class="btn-primary">Open Your Gift ∞</button>
+  </div>
+
+  <!-- Floating Top Controls -->
+  <nav class="hud-bar" aria-label="Story Controls">
+    <span class="hud-brand">Navya ∞ 143</span>
+    <button id="btn-music" class="btn-ghost" title="Toggle Romantic Music">♪ Music: Off</button>
+    <button id="btn-tour" class="btn-ghost" title="Automatically play through chapters">▶ Auto Tour</button>
+    <button id="btn-jump-gallery" class="btn-ghost">Photos (15)</button>
+    <button id="btn-jump-video" class="btn-ghost">Video ♥</button>
+  </nav>
+
+  <!-- Right Side Chapter Dots -->
+  <aside id="nav-dots" class="nav-dots" aria-label="Chapter Progress"></aside>
+
+  <!-- Story Sections -->
+  <main>
+    <!-- 1. Infinity I Love You -->
+    <section id="sec-infinity" class="stage-split" data-scene="infinity" data-title="Infinity I Love You">
+      <div class="stage-top">
+        <div class="eyebrow" id="hero-subtitle">INFINITY · 143 · FOREVER &amp; ALWAYS</div>
+        <h1 class="shimmer-name">I Love You ∞</h1>
+      </div>
+      <div class="stage-spacer" aria-hidden="true"></div>
+      <div class="stage-bottom glass-panel">
+        <p class="lead" id="hero-quote"></p>
+        <div class="scroll-hint">SCROLL TO BEGIN OUR 2025 → 2026 JOURNEY ↓</div>
+      </div>
+    </section>
+
+    <!-- 2. Her Names in 3D Particles + Crown N -->
+    <section id="sec-names" class="stage-split" data-scene="names" data-title="My Queen's Names">
+      <div class="stage-top">
+        <div class="eyebrow">Every Name My Heart Calls You</div>
+        <h2 id="active-name-display" class="shimmer-name">My Navya</h2>
+      </div>
+      <div class="stage-spacer" aria-hidden="true"></div>
+      <div class="stage-bottom glass-panel">
+        <p class="lead">Tap any name below to watch the 3D stardust swirl and spell it out in the sky for you:</p>
+        <div class="name-pills">
+          <button class="btn-ghost active" data-name-morph="NAVYA">Navya</button>
+          <button class="btn-ghost" data-name-morph="CHINNU">Chinnu</button>
+          <button class="btn-ghost" data-name-morph="BANGARU">Bangaru</button>
+          <button class="btn-ghost" data-name-morph="MY QUEEN">My Queen</button>
+          <button class="btn-ghost" data-name-morph="CROWN">♛ Crown &amp; N</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 3D Blooming Flower Bouquet -->
+    <section id="sec-bouquet" class="stage-split" data-scene="bouquet" data-title="3D Blooming Bouquet">
+      <div class="stage-top">
+        <div class="eyebrow">For My Bangaru</div>
+        <h2>A Bouquet That Never Fades</h2>
+      </div>
+      <div class="stage-spacer" aria-hidden="true"></div>
+      <div class="stage-bottom glass-panel">
+        <p class="lead">
+          21 sculpted 3D roses &amp; golden blossoms blooming just for you. Drag anywhere to spin the bouquet 360°.
+        </p>
+        <div class="bouquet-controls">
+          <button id="btn-rebloom" class="btn-primary">Bloom Again ✿</button>
+          <button id="btn-bouquet-sparkle" class="btn-ghost">✦ Sparkle Burst</button>
+          <label class="bloom-slider-wrap">
+            Bloom
+            <input id="bloom-slider" type="range" min="10" max="100" value="100" />
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 143 Animation -->
+    <section id="sec-143" class="stage-split" data-scene="143" data-title="143 · I Love You">
+      <div class="stage-top">
+        <div class="eyebrow">Three Numbers · One Forever</div>
+        <h2>One · Four · Three</h2>
+      </div>
+      <div class="stage-spacer" aria-hidden="true"></div>
+      <div class="stage-bottom">
+        <div id="cards-143" class="cards-143"></div>
+      </div>
+    </section>
+
+    <!-- 5. 3D Orbiting Memory Ring -->
+    <section id="sec-carousel" class="stage-split" data-scene="carousel" data-title="3D Memory Ring">
+      <div class="stage-top">
+        <div class="eyebrow">Floating In 3D Space</div>
+        <h2>Orbit of Our Memories</h2>
+      </div>
+      <div class="stage-spacer" aria-hidden="true"></div>
+      <div class="stage-bottom glass-panel">
+        <p class="lead">Drag horizontally to spin our 3D memory ring, or tap any floating frame to open it full-screen.</p>
+        <div class="bouquet-controls">
+          <button id="btn-spin-left" class="btn-ghost">⟲ Spin Left</button>
+          <button id="btn-spin-right" class="btn-ghost">Spin Right ⟳</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 2025 & 2026 Photo Gallery -->
+    <section id="sec-gallery" class="stage-center" data-scene="gallery" data-title="2025 → 2026 Photos">
+      <div class="gallery-wrap">
+        <div class="eyebrow">Every Frame With Chinnu</div>
+        <h2>2025 → 2026 Memories</h2>
+        <p class="lead">
+          From bright smiles and emerald silk to hand-in-hand roads, bike rides, and our Crown &amp; N promise.
+        </p>
+
+        <div class="gallery-toolbar">
+          <button class="btn-ghost active" data-filter="ALL">All Memories (15)</button>
+          <button class="btn-ghost" data-filter="2025">Chapter I · 2025</button>
+          <button class="btn-ghost" data-filter="2026">Chapter II · 2026</button>
+          <button id="btn-slideshow" class="btn-primary">▶ Play Photo Slideshow</button>
+        </div>
+
+        <div id="heading-2025" class="chapter-heading">Chapter One · 2025 — Where Magic Bloomed</div>
+        <div id="grid-2025" class="photo-grid"></div>
+
+        <div id="heading-2026" class="chapter-heading">Chapter Two · 2026 — Rides, Promises &amp; Forever</div>
+        <div id="grid-2026" class="photo-grid"></div>
+
+        <div class="upload-extra">
+          <label class="btn-ghost" style="cursor:pointer;">
+            + Add More Photos Live
+            <input id="extra-photo-input" type="file" accept="image/*" multiple hidden />
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Cinema Video Section -->
+    <section id="sec-cinema" class="stage-center" data-scene="cinema" data-title="Our Love Video">
+      <div class="gallery-wrap">
+        <div class="eyebrow">Moments In Motion</div>
+        <h2>Our Love Story Cinema</h2>
+        <p class="lead">Press play, my Queen — ambient music pauses automatically so you hear every second clearly.</p>
+        <div id="cinema-grid" class="cinema-grid"></div>
+        <div class="upload-extra">
+          <label class="btn-ghost" style="cursor:pointer;">
+            + Add Another Video Live
+            <input id="extra-video-input" type="file" accept="video/*" multiple hidden />
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Finale Love Letter & Fireworks -->
+    <section id="sec-finale" class="stage-center" data-scene="finale" data-title="Year-End With You">
+      <div class="finale-header">
+        <div class="eyebrow" id="letter-eyebrow">∞ · 143 · YEAR-END WITH YOU · FOREVER</div>
+        <h2 id="letter-title" class="shimmer-name">No One Can Match Your Love &amp; Care, My Queen</h2>
+        <p id="letter-subtitle" class="finale-subtitle">Year-End With You — My Chinnu, My Bangaru, My Navya</p>
+      </div>
+
+      <article class="letter-box">
+        <div id="letter-body"></div>
+        <div id="letter-sign" class="letter-sign"></div>
+      </article>
+
+      <div class="finale-actions">
+        <button id="btn-fireworks" class="btn-primary">✦ Launch Love Fireworks ✦</button>
+        <button id="btn-replay-story" class="btn-ghost">↺ Replay From Beginning</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-label="Photo Lightbox">
+    <button id="lb-close" class="lb-close" aria-label="Close">✕</button>
+    <div class="lightbox-frame">
+      <img id="lb-img" alt="Memory" />
+    </div>
+    <div class="lb-meta">
+      <h3 id="lb-title"></h3>
+      <p id="lb-sub"></p>
+    </div>
+    <div class="lb-controls">
+      <button id="lb-prev" class="lb-btn" aria-label="Previous photo">‹ Prev</button>
+      <button id="lb-slide-toggle" class="lb-btn" aria-label="Toggle slideshow">▶ Slideshow</button>
+      <button id="lb-next" class="lb-btn" aria-label="Next photo">Next ›</button>
+    </div>
+  </div>
+
+  <!-- Scripts: Three.js + Embedded High-Res Textures + Config + Engine + UI -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="media-data.js"></script>
+  <script src="config.js"></script>
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
